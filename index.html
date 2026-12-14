@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Quote or Joke Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen">
+    <article class="card" aria-live="polite">
+      <div class="quote-box">
+        <p id="quote" class="quote-text">Not all those who wander are lost.</p>
+      </div>
+
+      <hr class="divider">
+
+      <footer class="card-footer">
+        <button id="joke-btn" class="icon-btn joke-btn" type="button" aria-label="Generate random joke" title="Новая шутка">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/>
+          </svg>
+        </button>
+
+        <cite id="author" class="author">J. R. R. Tolkien</cite>
+
+        <button id="quote-btn" class="icon-btn dice-btn" type="button" aria-label="Generate new quote" title="Новая цитата">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" />
+            <circle cx="8.5" cy="8.5" r="1.5" class="dot" />
+            <circle cx="15.5" cy="8.5" r="1.5" class="dot" />
+            <circle cx="12" cy="12" r="1.5" class="dot" />
+            <circle cx="8.5" cy="15.5" r="1.5" class="dot" />
+            <circle cx="15.5" cy="15.5" r="1.5" class="dot" />
+          </svg>
+        </button>
+      </footer>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
