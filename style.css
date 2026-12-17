@@ -18,7 +18,7 @@ body {
   color: var(--text-main);
   background:
     linear-gradient(rgba(12, 14, 22, 0.25), rgba(10, 10, 14, 0.45)),
-    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80") center / cover no-repeat fixed;
+    url("Background_figma.png") center / cover no-repeat fixed;
   display: flex;
   align-items: center;
   justify-content: center;
